@@ -1,0 +1,31 @@
+
+
+1. Anthropic Services: User2@stalwartl.com 20$
+    1. claude.ai - chatgpt
+    2. claude code - CCDV-F
+    3. claude cowork
+
+2. Anthropic Services:
+    1. claude platform: llms [sonet, haiku, opus, fabel] - > Api gateway [token, rate limiting context size]
+        API Key -> 
+        AnthropicSDK
+        ClaudeAgentSDK
+
+Tokens -> 
+    hi how are you -> tokenization 
+        input -> 4 tokens -> haiku 
+        response [output] -> i am good -> 3 tokens -> 
+        
+Hallucination -> SLM small language model
+llama 13b
+
+    finantial 
+    healthcare
+    geolocation
+
+        where is a bank?  [search in finaicial domain -> prompt engg]
+        1. sbi bank is in next lane
+        2. blood bank is not here 
+        3. river bank is acrros the city
+
+

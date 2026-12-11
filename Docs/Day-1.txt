@@ -1,0 +1,65 @@
+AI Solutions: Anthropic: 
+    1. Gen AI Applications : AnthropicSDK -> rest api -> messageapi -> LLM
+        C/S -> 
+            1. Chatgpt:         ->              LLM [AI Brain] [stateless service] [it wont remember anything] [Cut off date of trained content]
+                chat bots: 
+                    1. limit -> server -> context window
+                    2. memory -> 
+                    3. tools, mcps, rag...
+            2. Claude.ai:
+            3. google ai mode:
+    2. Agents: [LLM, Prompt Template, RAG, Tools, MCP, Memory] [AnthropicSDK, CLaudeAgentSDK]
+        Backgroud service           ->          LLM 
+
+    3. Agentic AI Applications -> Goal [CLaudeAgentSDK]
+
+LLM:
+    Claude Haiku 5.2 [aug-2026]
+
+Recruitment Automation Application: hire a Java FSD senior role:
+    1. prepare a JD -> Agent [jd]
+    2. post this JD into Portals [internal, External]
+    3. process the candiate intrests
+    4. shortlist for interviews 
+    5. schedule the interviews 
+    .....
+    10. onboard the resource in a team []
+
+NLP: Natural language Processing 
+
+hire a Java FSD for senior role
+hire a Java FSD for senior role using only internal resources
+hire a Java FSD for senior role using only external resources
+
+
+AI Solutions: 
+    1. no code -> n8n, aws bedrock, mf
+    2. code -> framework SDK 
+        1. OS -> Langchain, langgraph, MAF, CLaude Agent SDK [client / server]
+
+    3. Anthropics:
+        1. AnthropicSDK
+        2. CLaude Agent SDK
+
+Anthropic Products/services:
+    1. Claude.ai [chatbot]
+    2. Claude code 
+    3. Claude cowork
+    4. Claude mobile
+    5. claude web browser
+    claude subscription -> 20$
+    6. claude platform -> api's : credits -> via tokens
+
+1. LLM: 
+
+    scaling deveops: 
+        vertical 
+        horizontal -> on demand resource allocation -> []
+
+    parallel processing: 
+        Lambdas -> functional programing -> task -> returns the result 
+
+    Attentition to input meaning 
+
+        the teacher thought the student with the book
+        teacher thought student book 
