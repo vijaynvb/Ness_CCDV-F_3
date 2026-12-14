@@ -29,3 +29,8 @@ llama 13b
         3. river bank is acrros the city
 
 
+1. Gen AI -> Client and server[llm] platform -> apikey 
+
+    Client app: Typescript or Python -> Modules -> PM 
+        Python -> reusable libraries -> panda's pypdf
+        interperter -> [Juypter Notebook] ipynb

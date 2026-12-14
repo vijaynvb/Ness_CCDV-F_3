@@ -1,0 +1,26 @@
+
+
+GenAI Application -> 
+    1. Framework -> Claude
+    2. PL 
+        1. Python 
+        2. Typescript
+
+1. Chatbots -> 
+2. Supportassitances ->
+
+
+1. Platform.claude.ai -> LLM's Anthropics -> Rest API
+
+2. AnthropicSDK -> for builiding application -> MessagesAPI 
+
+Rest api -> 
+request [json] 
+    1. model = model id 
+    2. max-tokens = 100 tokens output [budgeting]
+    3. message = [] -> conversation C/S- application/llm
+        User -> hi my name is vijay
+        Assistant -> hi vijay, how ru
+
+
+->  response [json] pipeline
