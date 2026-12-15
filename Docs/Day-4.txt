@@ -1,0 +1,51 @@
+
+1. MessageAPI: Anthropic SDK -> PIP
+
+    AClient.messages.create({model, temperature, thinking, max_tokens, system, messages,tools , stream=true})
+    AClient.messages.count_tokens() input token
+    AClient.messages.stream()
+
+Prompt engginering: 
+    CMD: CLI -> rm filename.txt
+    GUI: visual
+    NLP: plain Text -> "move the filename.txt to trash" "copy the filename.txt to bin folder" -> intent -> semaintic search
+
+LLM -> Hallucinations: 
+
+    prompt -> LLM
+        1. system instruction : you are the financial advisor -> role, and perform the task
+        2. context: [rag, tools, memory]
+        3. prompt [user question] : where is the bank? 
+        4. output indicator: 
+            one sentance 
+            xml
+            json
+            image
+            pdf 
+
+    Claude -> 
+        <xml tags>
+        create(
+        system = "<instruction>
+            you are the financial advisor
+        </instruction>
+        <employee details>
+            <name>
+            <age>
+        </employee details>
+        <output format>
+
+        <output format>"
+        )
+
+
+
+Temperature: 
+    0 [creative writing] [blog post, ebook] - 1 [deterministic] [yes, no] [validate the value]
+    0.5 - moderate
+
+LLM -> proba
+    tinking block -> plan 
+    text -> 10000 
+
+    streaming ->

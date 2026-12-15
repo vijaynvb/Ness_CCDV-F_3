@@ -21,6 +21,29 @@ request [json]
     3. message = [] -> conversation C/S- application/llm
         User -> hi my name is vijay
         Assistant -> hi vijay, how ru
+    4. stop_reason
+    5. thinking -> llm do a 2 step content generation
+        1. think [193 -> .....]
+        2. generate [1,2,3,4,5 ##]
 
+        effort -> [low, medium, max, extra ...]
 
 ->  response [json] pipeline
+    r1= Messages {
+        message_id = corellation id,
+        model=""
+        token usage= input, output
+        stop_reason= end_turn, maxt_tokens .......
+        type='message'
+
+    }
+
+
+LLM -> stateless -> realtime data or proprietary data [tool calling]
+
+Client [APP]          /           server [SLM, LLM] [claude]
+Tools                               Tool Calling [web search, web fetch, code interperter, tool_extraction]
+    [methods]
+
+
+Current weather of bangalore -> weatherapi's
