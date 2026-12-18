@@ -1,0 +1,16 @@
+
+1. Agent
+2. built in tools and management
+3. Hooks Gaurdrails
+4. Sub Agents
+5. Agent Oracastration
+6. Patterns
+
+1. Claude Code -> Agentic AI Solution:
+   1. Setup
+   2. Init and Folder structure
+   3. Memory -> Claude.md -> types of memory
+   4. Commands- Built in, Custom (Skill)
+   5. Sub Agents
+   6. Plugins
+

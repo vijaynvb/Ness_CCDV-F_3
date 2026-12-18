@@ -1,1 +1,4 @@
 Labs/.env
+.DS_Store
+Labs/__pycache__/*.*
+Labs/.venv

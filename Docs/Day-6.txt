@@ -1,0 +1,51 @@
+Tools: real time data, propritery context 
+    client -> 
+    server -> web search, web fecth - uri public uri's, code executer 
+
+prompt: write a poem of 10 lines on sky and generate a pdf 
+    python program -> code executer
+        pypdf -> create a pdf with 10 lines 
+
+
+1. MCP -> figma
+
+AI Application -> MCP -> 
+    3 rd party tool 
+
+    Claude code      mcp client ->  stdio | sse(steamed http)     -> MCP Server ->                Tools Figma version 1 ->  createdesign()
+                     mcp client ->  stdio | sse(steamed http)     -> MCP Server ->                      Figma version 2 -> makedesign()
+    github copilot   mcp client ->  stdio | sse(steamed http)     -> MCP Server ->                create file [edit, write, bash]
+    cursor           mcp client ->  stdio | sse(steamed http)     -> MCP Server ->   
+
+MCP -> 
+    1. ds in local system -> STDIO
+    2. ds is in remote system -> sse
+
+Built in mcp tools 
+custom mcp tools 
+
+
+AI Application + MCP Server -> local -> create a file 
+mcp server -> mcp client[claude code] 
+
+
+2. Agentic AI Application creation 
+
+    Agent: background -> task [LLM, Tools, MCP, Rag, Memory, Prompt management]
+
+
+Recruitment Automation Application: hire a Java FSD senior role:
+claudeagentsdk: 
+    agentloop(llm, list of agents [tools]) -> planned -> todo activites -> [parallel, sequenctional]
+        1. prepare a JD -> Agent [jd]
+        2. post this JD into Portals [internal, External]
+        3. process the candiate intrests
+        4. shortlist for interviews 
+        5. schedule the interviews 
+        .....
+        10. onboard the resource in a team []
+
+
+hire a Java FSD for senior role
+hire a Java FSD for senior role using only internal resources
+hire a Java FSD for senior role using only external resources

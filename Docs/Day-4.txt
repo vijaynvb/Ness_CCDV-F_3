@@ -49,3 +49,15 @@ LLM -> proba
     text -> 10000 
 
     streaming ->
+
+
+
+PDF -> 1000 pages
+
+    create(1000 pages) -> tokens -> client -> server -> latency -> store the file in the platform.claude.com 
+
+    Platform.claude.com -> wraper app [api gateway, file manager, cache server] -> token consumed -> LLM
+
+
+    Cache [latency, cost] -> 5 min storage, 1 hr storage -> SLA 
+        DMZ -> AWS, GCP, Azure -> Claude models 

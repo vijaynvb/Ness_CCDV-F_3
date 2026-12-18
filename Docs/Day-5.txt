@@ -1,0 +1,111 @@
+1. RAG
+2. Tools 
+    Custom tools
+    MCP Tools
+3. Agentic AI
+
+1000 page document: 2m tokens
+
+ai application: 
+
+C        /           S [File Upload (input token), Cache [5min, 1hr] ]
+prompt                    wraper app [fileid] + LLM 
+File upload -> every request take the file 
+
+cache -> first time it takes the complete file 
+
+
+LMS -> University -> courses -> sems -> subjects 
+    sylabus -> courses -> sems -> subjects -> 1000 pages
+
+        Chunks -> 
+            1. course + sem 
+
+
+relevant data of the sylabus: [RAG]
+
+prompt: which subject is difficult in 2nd sem of computer science -> NLP -> semantic search -> vector db
+
+Reading data from data source: 
+    pdf -> pypdf
+    url -> web crawl
+    db -> db connectors 
+
+embedding models [1 dimensional matrix array] 
+
+1. dot [] X [] -> 0 no match - 1 exact match
+    [.1,.2,.3,.4] X [.1,.2,.3,.4] = 1
+    [.1,.2,.3,.4] X [.7,.8,.9,.10] = 0
+    [.1,.2,.3,.4] X [.1,.2,.9,.10] = .5
+
+
+Voyage.ai
+    1. embedding model -> input text -> vector array
+    2. vector db -> store vector array
+
+
+    semantic -> vectors search -> db chuncks
+    exact match-> key_word_match -> data 
+
+
+RAG -> huge data source -> chunks -> embeding -> db -> semantic search + retrevial + augment+ generate
+        pdf
+        db
+
+stock, weather -> tools 
+    1. client tools 
+    2. serrver tools
+    3. third party tools -> MCP A2A
+
+
+
+1. how many tools are their
+2. what the tools can do 
+3. how will llm know how many tools are their
+4. invoke the tool instruction to be given by llm 
+5. sdk should execute the tool -> function ( parameters) -> return 
+6. send the result to your llm 
+7. get the final response 
+
+@tool(
+    {
+        name: add
+        description: add two numbers
+        paratmeters:
+        [{
+            name:a
+            type: int
+        },
+        {
+            name:b
+            type: int
+        }]
+    }
+)
+def add(a,b):
+    return a+b
+
+def sub(a,b):
+    return a-b
+
+def mul(a,b):
+    return a*b
+
+def div(a,b):
+    return a\b
+
+create(model, messages, max_token, tools=[add,sub,mul,div])
+
+prompt1 = "what is the sum of 3 and 4"
+prompt2 = "what is the sum of 3 and 4 and multiplied with 10"
+prompt3 = "what is the sum of 3 and 4 and subtrtact with 6"
+
+
+Client side tools -> AI Application 
+
+AI Application -> MCP -> 
+    3 rd party tool 
+
+    Claude code             Tools Figma -> UI/UX
+    github copilot
+    cursor
